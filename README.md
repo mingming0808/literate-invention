@@ -7,7 +7,7 @@
 
 **点击进入 ClassFlow 课堂互动系统：<https://mingming0808.github.io/literate-invention/>**
 
-- 本地预览：<http://127.0.0.1:8899/>
+- 本地预览：<http://2026-12-18-18-13-01/>
 
 ## 🎓 可操作课堂互动系统（最终呈现入口）
 
