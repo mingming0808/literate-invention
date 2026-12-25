@@ -5,7 +5,7 @@
 
 ## 🌐 在线访问
 
-**点击进入 ClassFlow 课堂互动系统：<https://mingming0808.github.io/literate-invention/>**
+**点击进入 ClassFlow 课堂互动系统：<file:///C:/Users/小李同学/WorkBuddy/2026-12-18-18-13-01/isad-classflow/index.html>**
 
 ---
 
@@ -38,7 +38,7 @@ python -m http.server 8899
 
 然后浏览器访问：<http://127.0.0.1:8899/>
 
-托管到 GitHub Pages 后，直接访问 <https://mingming0808.github.io/literate-invention/> 即可，无需构建步骤。
+用浏览器打开 <file:///C:/Users/小李同学/WorkBuddy/2026-12-18-18-13-01/isad-classflow/index.html> 即可，无需构建步骤。
 
 ## 四、现场演示指南
 
@@ -84,4 +84,4 @@ python -m http.server 8899
 - 学号：`<请填写学号>`
 - 姓名：`<请填写姓名>`
 - 选题方向：课堂数据仓 + 公平考核增强
-- 在线访问：<https://mingming0808.github.io/literate-invention/>
+- 在线访问：<file:///C:/Users/小李同学/WorkBuddy/2026-12-18-18-13-01/isad-classflow/index.html>
